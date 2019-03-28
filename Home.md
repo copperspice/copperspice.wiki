@@ -18,6 +18,6 @@ Contains information about supported platforms, package requirements, how to bui
 * [CS API](https://www.copperspice.com/docs/cs_api/index.html)
 
 
-#### Requested Enhancements
+#### Outstanding Enhancements
 
-[Pending Items](https://github.com/copperspice/copperspice/milestones)
+* [Current Items](https://github.com/copperspice/copperspice/milestones)
