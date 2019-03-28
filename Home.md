@@ -3,7 +3,7 @@
 
 #### Links to prebuilt binaries and source
 
-* [CopperSpice binaries](http://download.copperspice.com/copperspice/)
+* [CopperSpice Library](http://download.copperspice.com/copperspice/)
 
 * [KitchenSink Demo](http://download.copperspice.com/kitchensink)
 
@@ -17,3 +17,7 @@ Contains information about supported platforms, package requirements, how to bui
 
 * [CS API](https://www.copperspice.com/docs/cs_api/index.html)
 
+
+#### Requested Enhancements
+
+[Pending Items](https://github.com/copperspice/copperspice/milestones)
