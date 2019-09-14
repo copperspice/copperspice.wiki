@@ -13,11 +13,9 @@
 #### Links to documentation
 
 * [CS Overview](https://www.copperspice.com/docs/cs_overview/index.html) \
-Contains information about supported platforms, package requirements, how to build a sample project, migration from Qt, etc
+Contains information about supported platforms, package requirements, how to build a sample CopperSpice project, migration from Qt, etc
 
-* [CS API](https://www.copperspice.com/docs/cs_api/index.html)
+* [CS API Stable](https://www.copperspice.com/docs/cs_api_1.5/index.html)
 
+* [CS API](https://www.copperspice.com/docs/cs_api_1.6/index.html)
 
-#### Outstanding Enhancements
-
-* [Current Items](https://github.com/copperspice/copperspice/milestones)
