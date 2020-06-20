@@ -3,7 +3,7 @@
 
 #### Links to prebuilt binaries and source
 
-* [CopperSpice Library](http://download.copperspice.com/copperspice/)
+* [CopperSpice Downloads](http://download.copperspice.com/copperspice/)
 
 * [KitchenSink Demo](http://download.copperspice.com/kitchensink)
 
