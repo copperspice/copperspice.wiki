@@ -5,9 +5,9 @@
 
 * [CopperSpice Downloads](http://download.copperspice.com/copperspice/)
 
-* [KitchenSink Demo](http://download.copperspice.com/kitchensink)
+* [KitchenSink Downloads](http://download.copperspice.com/kitchensink)
 
-* [Diamond Editor](http://download.copperspice.com/diamond)
+* [Diamond Editor Downloads](http://download.copperspice.com/diamond)
 
 
 #### Links to documentation
