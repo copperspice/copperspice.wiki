@@ -15,8 +15,7 @@
 * [CS Overview](https://www.copperspice.com/docs/cs_overview/index.html) \
 Contains information about supported platforms, package requirements, how to build a sample CopperSpice project, migration from Qt, etc
 
-* [CS API 1.6](https://www.copperspice.com/docs/cs_api_1.6/index.html)
+* [CS API 1.7](https://www.copperspice.com/docs/cs_api_1.7/index.html)
 
-* [CS API 1.5 Stable](https://www.copperspice.com/docs/cs_api_1.5/index.html)
 
 
